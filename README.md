@@ -25,7 +25,6 @@ A portfolio demo for dealerships: record → transcribe → score leads → foll
 [How it works](#-how-it-works) ·
 [Features](#-features) ·
 [Tech stack](#-tech-stack) ·
-[Demo video](#-demo-video) ·
 [Docs](#-docs)
 
 <br />
@@ -89,7 +88,7 @@ Call / upload  →  Deepgram (transcript + speakers)
 | Speech | Deepgram (transcription + optional Aura voice-over) |
 | LLM | Google Gemini Flash (primary) · OpenAI optional |
 | Telephony | Twilio Voice + SMS |
-| QA / demo | Playwright e2e + recorded walkthrough |
+| QA / demo | Playwright e2e |
 
 ---
 
@@ -134,25 +133,11 @@ See [`.env.example`](.env.example).
 
 ---
 
-## Demo video
-
-A full-app walkthrough with Deepgram Aura narration:
-
-- Video: [`demo-videos/AI_Call_Assistant_Demo_with_voiceover.mp4`](demo-videos/AI_Call_Assistant_Demo_with_voiceover.mp4)
-- Captions: [`demo-videos/captions.srt`](demo-videos/captions.srt)
-
-```bash
-npm run demo:video      # Playwright UI recording
-npm run demo:voiceover  # Deepgram TTS over captions.srt
-```
-
-How-to guide: [`docs/MANUAL_TEST_CALL.md`](docs/MANUAL_TEST_CALL.md)
-
 ---
 
 ## Docs
 
-- [How to use the app](docs/MANUAL_TEST_CALL.md) — Calls, Leads, Test call (matches the demo video)
+- [How to use the app](docs/MANUAL_TEST_CALL.md) — Calls, Leads, Test call
 - [Supabase schema](supabase/schema.sql)
 - [Demo transcript samples](demo-samples/)
 

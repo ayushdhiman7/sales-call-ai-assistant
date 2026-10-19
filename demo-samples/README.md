@@ -26,4 +26,4 @@ Fixture for demos / Playwright: **`fixtures/sample-call.mp3`**
 
 Or record yourself reading one of the scripts above and upload that file.
 
-See **`docs/MANUAL_TEST_CALL.md`** for the full app how-to (Calls, Leads, Test call) and `npm run demo:video` for a 1920×1080 overview recording.
+See **`docs/MANUAL_TEST_CALL.md`** for the full app how-to (Calls, Leads, Test call).
