@@ -1,0 +1,7 @@
+Agent: Thanks for calling Summit Auto Sales, this is Jessica Moore. How can I help you today?
+Customer: Hi Jessica, my name is Arjun Patel. I'm looking for a used SUV under twenty-five thousand for my family.
+Agent: Perfect timing — we have several solid SUVs in that range. What's your timeline?
+Customer: I'd like to test drive this week if possible. Thursday afternoon works best for me.
+Agent: Thursday at three works. I can hold three options under twenty-five K and text them over after this call.
+Customer: That would be great. My number is five five five zero one four two zero one zero.
+Agent: Got it, Arjun. You're set for Thursday at three. Talk soon.

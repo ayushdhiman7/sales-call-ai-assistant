@@ -1,0 +1,8 @@
+Agent: Summit Auto Sales, David Chen speaking. How can I help?
+Customer: Hi, this is Priya Sharma. I'm thinking about a reliable used sedan, something around twenty thousand.
+Agent: Nice — we have a few clean Camrys and Accords in that neighborhood. When were you hoping to come in?
+Customer: Not sure yet. Maybe in the next couple of weeks. I'm still comparing prices online.
+Agent: Totally fine. Want me to text a short list so you can look them over at home?
+Customer: A text would help. No rush on a test drive for now.
+Agent: I'll send three sedan options around twenty K today. Whenever you're ready we can book a visit.
+Customer: Thanks, David. Appreciate it.

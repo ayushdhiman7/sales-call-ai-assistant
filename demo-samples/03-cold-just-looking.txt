@@ -1,0 +1,8 @@
+Agent: Marcus Lee at Summit Auto Sales. How may I assist?
+Customer: Hi, this is Vikram Malhotra. I'm just calling to see what you have on the lot. Not really buying right now.
+Agent: No problem. Are you browsing SUVs, trucks, or cars?
+Customer: Honestly just looking. Maybe later this year if prices drop. No budget set.
+Agent: Got it. I can send a general inventory link if that helps.
+Customer: Sure, but I probably won't reply for a while. I'm not ready to test drive or talk financing.
+Agent: Understood. I'll text the inventory link and you can reach out whenever you're ready.
+Customer: Okay, thanks.

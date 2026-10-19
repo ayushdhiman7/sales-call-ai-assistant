@@ -1,0 +1,8 @@
+Agent: Jessica here at Summit Auto Sales. How can I help?
+Customer: Hi, my name is Meera Kapoor. I want to trade in my 2016 Honda Civic and get into a used RAV4 or CR-V.
+Agent: We can work a trade-in appraisal today. What's your target payment or budget?
+Customer: I'd like to stay under four hundred a month with financing, and I can put three thousand down.
+Agent: That fits several AWD crossovers we have. Can you come in tomorrow morning for an appraisal and test drive?
+Customer: Tomorrow at ten works. Please text me the three best RAV4 and CR-V options under thirty K.
+Agent: Done — I'll send those by SMS and hold ten AM for your trade-in appraisal.
+Customer: Perfect. Looking forward to it.
